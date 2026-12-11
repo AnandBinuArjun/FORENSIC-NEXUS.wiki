@@ -10,7 +10,7 @@
 | **Implementation Status** | Implemented |
 | **Validation Level** | CI & Browser Security Verified |
 | **Last Verified** | 2026-12-11 |
-| **Reference Commit** | `848d1ab` |
+| **Reference Commit** | `0085a49` |
 
 ---
 
